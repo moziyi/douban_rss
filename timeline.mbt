@@ -25,6 +25,8 @@ pub fn category_from_url(url : String) -> String {
     "book"
   } else if url.find("game.douban.com") is Some(_) {
     "game"
+  } else if url.find("douban.com/game/") is Some(_) {
+    "game"
   } else {
     ""
   }

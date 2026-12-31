@@ -168,6 +168,10 @@ test "category inferred from douban subject host" {
     @douban_rss.category_from_url("https://game.douban.com/subject/4/"),
     "game",
   )
+  assert_eq(
+    @douban_rss.category_from_url("http://www.douban.com/game/26935092/"),
+    "game",
+  )
   assert_eq(@douban_rss.category_from_url("https://example.com/x"), "")
 }
 
