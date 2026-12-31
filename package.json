@@ -1,0 +1,13 @@
+{
+  "name": "douban-rss-timeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "moon build --target wasm-gc --release",
+    "test:moon": "moon test",
+    "test:host": "node --test host/host.test.mjs host/security.test.mjs host/config.test.mjs",
+    "test": "npm run build && npm run test:moon && npm run test:host",
+    "start": "node host/server.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+import {
+  "kansen/douban_rss",
+}
+
+pkgtype(kind: "foreign_library")
+
+options(
+  link: { "wasm-gc": { "use-js-builtin-string": true } },
+)

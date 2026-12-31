@@ -1,0 +1,27 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "kansen/douban_rss"
+
+// Values
+pub fn category_from_url(String) -> String
+
+pub fn decode_xml_entities(String) -> String
+
+pub fn item_blocks(String) -> Array[String]
+
+pub fn parse_rfc2822_date(String) -> String
+
+pub fn rss_to_timeline(String, String) -> String
+
+pub fn split_action(String) -> (String, String)
+
+pub fn tag_value(String, String) -> String
+
+pub fn unwrap_cdata(String) -> String
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

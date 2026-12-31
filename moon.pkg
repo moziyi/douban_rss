@@ -1,0 +1,5 @@
+// Core library: pure RSS -> timeline JSON conversion, no I/O.
+import {
+  "moonbitlang/core/json",
+  "kansen/douban_rss/fixtures",
+} for "test"
